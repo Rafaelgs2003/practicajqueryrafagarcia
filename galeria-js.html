@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Galería · JavaScript nativo · Laboratorio del río</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <script defer src="js/peces.js"></script>
+    <script defer src="js/galeria-js.js"></script>
+</head>
+
+<body class="pagina-galeria">
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+    <header class="cabecera"><a href="index.html">LABORATORIO DEL RÍO</a><span>Práctica 08</span></header>
+    <main id="contenido" tabindex="-1">
+        <div class="introduccion">
+            <p class="subtitulo">JavaScript nativo</p>
+            <h1>Galería de especies</h1>
+            <p>Personaliza el fondo y crea tu colección de peces.</p>
+        </div>
+        <form id="controles" class="panel controles">
+            <div class="color"><label for="color">Color de fondo</label><input id="color" type="color" value="#bfded1">
+            </div>
+            <button type="submit">Añadir tarjeta</button>
+            <button type="button" class="secundario" id="restablecer">Restablecer</button>
+        </form>
+        <p id="aviso" class="aviso" role="status"></p>
+        <div id="galeria" class="galeria" aria-label="Colección de peces"></div>
+        <p><a href="index.html">Volver a los ejercicios</a></p>
+    </main>
+    <footer>Laboratorio del río · Cuatro versiones, dos ejercicios</footer>
+</body>
+
+</html>

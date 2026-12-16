@@ -1,0 +1,159 @@
+/* Estilos generales */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f7f1;
+    color: #172e2b;
+    line-height: 1.5;
+}
+
+.cabecera {
+    background-color: #173732;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.cabecera a {
+    color: white;
+    margin-right: 15px;
+}
+
+main,
+footer {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+a,
+.subtitulo,
+.etiqueta,
+.numero {
+    color: #116150;
+}
+
+button {
+    background-color: #116150;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.secundario {
+    background-color: #435f5a;
+}
+
+/* Enlaces de teclado y textos para lectores de pantalla */
+.saltar,
+.solo-lectores {
+    position: absolute;
+    left: -9999px;
+}
+
+.saltar:focus {
+    left: 0;
+    background-color: white;
+    padding: 10px;
+}
+
+/* Inicio y galeria */
+.ejercicios,
+.galeria,
+.controles,
+.color,
+.acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.ejercicio,
+.panel,
+.tarjeta {
+    background-color: white;
+    border: 1px solid #c9dbd2;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.ejercicio,
+.tarjeta {
+    flex: 1 1 220px;
+}
+
+.ejercicio {
+    text-decoration: none;
+}
+
+.ejercicio:hover {
+    border-color: #116150;
+}
+
+.ejercicio strong,
+.ejercicio span {
+    display: block;
+}
+
+.ejercicio strong,
+.pie-tarjeta h2 {
+    font-size: 20px;
+    color: #172e2b;
+}
+
+.color,
+.controles {
+    align-items: center;
+}
+
+.color input {
+    height: 40px;
+}
+
+/* JavaScript guarda el color elegido en --choice */
+.pagina-galeria {
+    --choice: #bfded1;
+    background-color: color-mix(in srgb, var(--choice) 15%, white);
+}
+
+.imagen-pez {
+    background-color: var(--choice);
+    text-align: center;
+}
+
+.imagen-pez img {
+    width: 100%;
+    max-width: 175px;
+}
+
+/* Test de reflejos */
+.pista {
+    width: 100%;
+    min-height: 250px;
+    background-color: #173732;
+}
+
+.texto-pista {
+    display: block;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.pista[data-estado="espera"] {
+    background-color: #28395a;
+}
+
+.pista[data-estado="senal"] {
+    background-color: #b72531;
+}
+
+.pista[data-estado="temprano"] {
+    background-color: #5b3b19;
+}
+
+.pista[data-estado="resultado"] {
+    background-color: #284e51;
+}

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Reflejos · JavaScript nativo · Laboratorio del río</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <script defer src="js/reflejos-js.js"></script>
+</head>
+
+<body class="pagina-reflejos">
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+    <header class="cabecera"><a href="index.html">LABORATORIO DEL RÍO</a><span>Práctica 08</span></header>
+    <main id="contenido" tabindex="-1">
+        <div class="introduccion">
+            <p class="subtitulo">JavaScript nativo</p>
+            <h1>Test de reflejos</h1>
+            <p>Pulsa para empezar. Cuando aparezca «¡Ahora!» sobre fondo rojo, pulsa otra vez lo más rápido posible.</p>
+        </div>
+        <button id="pista" type="button" class="pista" data-estado="inicio" aria-describedby="ayuda">
+            <span class="texto-pista" id="estado" aria-hidden="true">Empezar</span>
+            <span id="detalle" class="detalle-pista" aria-hidden="true">Pulsa para iniciar un intento.</span>
+            <span class="solo-lectores">Zona del test de reflejos</span>
+        </button>
+        <p id="anuncio" class="solo-lectores" role="status" aria-atomic="true"></p>
+        <p id="ayuda" class="ayuda">Puedes usar ratón, toque, Intro o Espacio. No te adelantes: el tiempo de espera
+            cambia en cada intento.</p>
+        <p><a href="index.html">Volver a los ejercicios</a></p>
+    </main>
+    <footer>Laboratorio del río · Cuatro versiones, dos ejercicios</footer>
+</body>
+
+</html>
